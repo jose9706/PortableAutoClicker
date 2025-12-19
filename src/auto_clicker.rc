@@ -1,0 +1,27 @@
+GLFW_ICON ICON "auto_clicker.ico"
+
+1 VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+	//BLOCK "080904E4" 	// English UK
+    BLOCK "040904E4"	// English US
+    BEGIN
+	  VALUE "CompanyName", "jose9706"
+      VALUE "FileDescription", "auto_clicker | Autoclicker with Raygui and Raylib"
+      VALUE "FileVersion", "1.0"
+      VALUE "InternalName", "auto_clicker"
+      VALUE "LegalCopyright", "(c) 2024 jose9706"
+      //VALUE "OriginalFilename", "auto_clicker.exe"
+      VALUE "auto_clicker", "auto_clicker"
+      VALUE "ProductVersion", "1.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+	//VALUE "Translation", 0x809, 1252	// English UK
+    VALUE "Translation", 0x409, 1252	// English US
+  END
+END
